@@ -8,6 +8,8 @@ In the Spring framework, the IoC container is represented by the interface Appli
 ## What is Dependency Injection?
 Dependency injection is a pattern through which to implement IoC, where the control being inverted is the setting of object’s dependencies.
 
+![text](https://github.com/radu-pisoi/spring-knowledge/blob/master/mockups/bean%20initialization.png)
+
 Dependency Injection in Spring can be done through constructors, setters or fields.
 ### Setter-Based Dependency Injection
 The container will call setter methods of our class, 
