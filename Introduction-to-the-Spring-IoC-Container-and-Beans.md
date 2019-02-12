@@ -14,32 +14,31 @@ In the Spring framework, the ``IoC`` container is represented by the interface `
 ### Setter-Based Dependency Injection
 The container will call setter methods of our class, after invoking a no-argument constructor or no-argument static factory method to instantiate the bean.
 
-See samples in: ``src/main/java/com/oxygenxml/knowledge/spring/bean/di/setter``
+See sample in: ``src/main/java/com/oxygenxml/knowledge/spring/bean/di/setter``
 
 ### Field-Based Dependency Injection
 In case of Field-Based DI, we can inject the dependencies by marking them with an @Autowired annotation:
 
-See samples in: ``src/main/java/com/oxygenxml/knowledge/spring/bean/di/field``
+See sample in: ``src/main/java/com/oxygenxml/knowledge/spring/bean/di/field``
 
-## Spring Bean Lifecycle. Custom Action attached with bean creation and destruction
-To run a custom code after bean initialization you can use @PostConstruct annotation or InitializingBean interface.
+## Spring Bean Lifecycle. Custom action attached with bean creation and destruction
 
-A method annotated with @PreDestroy runs only once, just before Spring removes our bean from the application context.
+![Bean Lifecycle](https://github.com/radu-pisoi/spring-knowledge/blob/master/mockups/bean%20initialization.png)
+To run a custom code after bean initialization you can use ``@PostConstruct`` annotation or ``InitializingBean`` interface.
 
-The @Bean initMethod attribute
-Then, we can define the bean using the @Bean annotation:
+A method annotated with ``@PreDestroy`` runs only once, just before Spring removes our bean from the application context.
 
+The ``@Bean`` ``initMethod`` attribute can be used to define an initialization method.
 
-The JSR-250 @PostConstruct and @PreDestroy annotations are generally
-considered best practice for receiving lifecycle callbacks in a modern Spring application. 
-Using these annotations means that your beans are not coupled to Spring-specific interfaces.
+**Note**: The JSR-250 ``@PostConstruct`` and ``@PreDestroy`` annotations are generally considered best practice for receiving lifecycle callbacks in a modern Spring application.  Using these annotations means that your beans are not coupled to Spring-specific interfaces.
 
 ## Lazy Initialization
-The @Lazy annotation has been present since Spring version 3.0. There’re several ways to tell the IoC container to initialize a bean lazily.
+The ``@Lazy`` annotation has been present since Spring version 3.0. There’re several ways to tell the IoC container to initialize a bean lazily.
 https://www.baeldung.com/spring-lazy-annotation
 
 ## @Qualifier to resolve ambiguous situations
-We use @Qualifier along with @Autowired to provide the bean id or bean name we want to inject in ambiguous situations.
+We use ``@Qualifier`` along with ``@Autowired`` to provide the bean id or bean name we want to inject in ambiguous situations.
+
 See sample from com.oxygenxml.knowledge.spring.bean.qualifier
 
 ## Spring Bean Scopes
@@ -53,7 +52,6 @@ The latest version of Spring framework defines 6 types of scopes:
 * websocket
 
 The last four scopes mentioned request, session, application and websocket are only available in a web-aware application.
-
 
 https://www.baeldung.com/spring-bean-scopes
 
