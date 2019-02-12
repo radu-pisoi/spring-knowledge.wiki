@@ -1,19 +1,18 @@
 ## What is Inversion of Control?
-Def: Inversion of Control is a principle in software engineering by which the control of objects or portions of a program is transferred to a container or framework.
+**Def**: ``Inversion of Control(IoC)`` is a principle in software engineering by which the control of objects or portions of a program is transferred to a container or framework.
 
-Def: IoC is a design pattern that describes inverting the flow of control in a system, so execution flow is not controlled by a central piece of code. This means that components should only depend on abstractions of other components and are not be responsible for handling the creation of dependent objects. Instead, object instances are supplied at runtime by an IoC container through Dependency Injection (DI).
+**Def**: ``IoC`` is a design pattern that describes inverting the flow of control in a system, so execution flow is not controlled by a central piece of code. This means that components should only depend on abstractions of other components and are not be responsible for handling the creation of dependent objects. Instead, object instances are supplied at runtime by an IoC container through ``Dependency Injection (DI)``.
 
-In the Spring framework, the IoC container is represented by the interface ApplicationContext. The Spring container is responsible for instantiating, configuring and assembling objects known as beans, as well as managing their lifecycle.
+In the Spring framework, the ``IoC`` container is represented by the interface ``ApplicationContext``.
 
 ## What is Dependency Injection?
-Dependency injection is a pattern through which to implement IoC, where the control being inverted is the setting of object’s dependencies.
+``Dependency injection`` is a pattern through which to implement ``IoC``, where the control being inverted is the setting of object’s dependencies.
 
+## Sample App Diagram
 ![text](https://github.com/radu-pisoi/spring-knowledge/blob/master/mockups/class%20design.png)
 
-Dependency Injection in Spring can be done through constructors, setters or fields.
 ### Setter-Based Dependency Injection
-The container will call setter methods of our class, 
-after invoking a no-argument constructor or no-argument static factory method to instantiate the bean.
+The container will call setter methods of our class, after invoking a no-argument constructor or no-argument static factory method to instantiate the bean.
 
 ### Field-Based Dependency Injection
 In case of Field-Based DI, we can inject the dependencies by marking them with an @Autowired annotation:
