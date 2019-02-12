@@ -15,7 +15,7 @@ In the Spring framework, the ``IoC`` container is represented by the interface `
 The container will call setter methods of our class, after invoking a no-argument constructor or no-argument static factory method to instantiate the bean.
 
 See sample in: ``src/main/java/com/oxygenxml/knowledge/spring/bean/di/setter``
-
+[Spring Documentation](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-setter-injection)
 ### Field-Based Dependency Injection
 In case of Field-Based DI, we can inject the dependencies by marking them with an @Autowired annotation:
 
